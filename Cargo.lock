@@ -2665,6 +2665,30 @@ dependencies = [
 ]
 
 [[package]]
+name = "solana-geyser-grpc-client"
+version = "0.5.2+solana.1.14.15"
+dependencies = [
+ "anyhow",
+ "backoff",
+ "cargo-lock",
+ "clap",
+ "futures",
+ "git-version",
+ "hyper",
+ "lazy_static",
+ "log",
+ "prost",
+ "protobuf-src",
+ "solana-geyser-grpc",
+ "thiserror",
+ "tokio",
+ "tokio-stream",
+ "tonic",
+ "tonic-build",
+ "vergen",
+]
+
+[[package]]
 name = "solana-geyser-plugin-interface"
 version = "1.14.15"
 source = "git+https://github.com/rpcpool/solana-public.git?tag=v1.14.15-geyser-block-v2#3891feedce26dc7ebfe41f02b798c4b51cf7694c"
